@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Menu Lab</string>
+    <string name="menu_settings">Настройки</string>
+    <string name="menu_help">Помощь</string>
+    <string name="menu_about">О программе</string>
+    <string name="menu_exit">Выход</string>
+    <string name="menu_red">Красный фон</string>
+</resources>
